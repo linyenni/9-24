@@ -1,0 +1,5 @@
+a=int(input('全班人數'))
+p=int(input('已交人數'))
+l=(f'{p/a:.01%}')
+w=a-p
+print(f'繳交率={l}, 未繳交人數={w}')
