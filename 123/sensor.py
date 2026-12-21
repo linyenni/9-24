@@ -1,4 +1,3 @@
-#"""超音波感測、RGB 致動與遞迴輔助函式模組。"""
 
 import random
 import time

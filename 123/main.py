@@ -1,4 +1,4 @@
-"""CLI 互動驗證、感測迴圈與 MQTT 整合進入點。"""
+
 
 import time
 

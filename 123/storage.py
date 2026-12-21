@@ -1,5 +1,3 @@
-"""感測歷史序列管理與 CSV / JSON 檔案寫入模組。"""
-
 import csv
 import json
 import time
