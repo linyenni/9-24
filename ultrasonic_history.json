@@ -1,0 +1,722 @@
+[
+  {
+    "timestamp": 1797857557,
+    "student_id": "D1546968",
+    "distance_cm": 139.8,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857569,
+    "student_id": "D1546968",
+    "distance_cm": 172.5,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857581,
+    "student_id": "D1546968",
+    "distance_cm": 64.4,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857593,
+    "student_id": "D1546968",
+    "distance_cm": 222.5,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857605,
+    "student_id": "D1546968",
+    "distance_cm": 58.5,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857617,
+    "student_id": "D1546968",
+    "distance_cm": 60.2,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857629,
+    "student_id": "D1546968",
+    "distance_cm": 174.2,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857641,
+    "student_id": "D1546968",
+    "distance_cm": 77.3,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857653,
+    "student_id": "D1546968",
+    "distance_cm": 94.4,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857665,
+    "student_id": "D1546968",
+    "distance_cm": 64.0,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857677,
+    "student_id": "D1546968",
+    "distance_cm": 174.0,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857689,
+    "student_id": "D1546968",
+    "distance_cm": 108.0,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857701,
+    "student_id": "D1546968",
+    "distance_cm": 54.2,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857713,
+    "student_id": "D1546968",
+    "distance_cm": 29.8,
+    "status": "紅燈亮（<=50 cm）",
+    "rgb": {
+      "red": true,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857725,
+    "student_id": "D1546968",
+    "distance_cm": 74.4,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857737,
+    "student_id": "D1546968",
+    "distance_cm": 164.0,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857749,
+    "student_id": "D1546968",
+    "distance_cm": 197.7,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857761,
+    "student_id": "D1546968",
+    "distance_cm": 104.8,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857773,
+    "student_id": "D1546968",
+    "distance_cm": 116.5,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857785,
+    "student_id": "D1546968",
+    "distance_cm": 148.3,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857797,
+    "student_id": "D1546968",
+    "distance_cm": 141.9,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857809,
+    "student_id": "D1546968",
+    "distance_cm": 160.9,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857821,
+    "student_id": "D1546968",
+    "distance_cm": 141.6,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857833,
+    "student_id": "D1546968",
+    "distance_cm": 158.6,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857845,
+    "student_id": "D1546968",
+    "distance_cm": 217.7,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857857,
+    "student_id": "D1546968",
+    "distance_cm": 165.5,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857869,
+    "student_id": "D1546968",
+    "distance_cm": 216.2,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857881,
+    "student_id": "D1546968",
+    "distance_cm": 131.4,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857893,
+    "student_id": "D1546968",
+    "distance_cm": 181.7,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857905,
+    "student_id": "D1546968",
+    "distance_cm": 121.4,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857917,
+    "student_id": "D1546968",
+    "distance_cm": 157.3,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857929,
+    "student_id": "D1546968",
+    "distance_cm": 173.3,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857941,
+    "student_id": "D1546968",
+    "distance_cm": 80.9,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857953,
+    "student_id": "D1546968",
+    "distance_cm": 60.9,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857965,
+    "student_id": "D1546968",
+    "distance_cm": 108.4,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857977,
+    "student_id": "D1546968",
+    "distance_cm": 76.4,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797857989,
+    "student_id": "D1546968",
+    "distance_cm": 77.7,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858001,
+    "student_id": "D1546968",
+    "distance_cm": 191.3,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858013,
+    "student_id": "D1546968",
+    "distance_cm": 86.6,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858025,
+    "student_id": "D1546968",
+    "distance_cm": 150.7,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858037,
+    "student_id": "D1546968",
+    "distance_cm": 105.0,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858049,
+    "student_id": "D1546968",
+    "distance_cm": 15.5,
+    "status": "紅燈亮（<=50 cm）",
+    "rgb": {
+      "red": true,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858061,
+    "student_id": "D1546968",
+    "distance_cm": 203.5,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858073,
+    "student_id": "D1546968",
+    "distance_cm": 142.2,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858085,
+    "student_id": "D1546968",
+    "distance_cm": 194.3,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858097,
+    "student_id": "D1546968",
+    "distance_cm": 39.4,
+    "status": "紅燈亮（<=50 cm）",
+    "rgb": {
+      "red": true,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858109,
+    "student_id": "D1546968",
+    "distance_cm": 105.5,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858121,
+    "student_id": "D1546968",
+    "distance_cm": 139.2,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858133,
+    "student_id": "D1546968",
+    "distance_cm": 45.4,
+    "status": "紅燈亮（<=50 cm）",
+    "rgb": {
+      "red": true,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858145,
+    "student_id": "D1546968",
+    "distance_cm": 189.5,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858157,
+    "student_id": "D1546968",
+    "distance_cm": 216.1,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858169,
+    "student_id": "D1546968",
+    "distance_cm": 219.5,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858181,
+    "student_id": "D1546968",
+    "distance_cm": 167.7,
+    "status": "綠燈亮（100~200 cm）",
+    "rgb": {
+      "red": false,
+      "green": true,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858193,
+    "student_id": "D1546968",
+    "distance_cm": 31.7,
+    "status": "紅燈亮（<=50 cm）",
+    "rgb": {
+      "red": true,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858205,
+    "student_id": "D1546968",
+    "distance_cm": 211.7,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858217,
+    "student_id": "D1546968",
+    "distance_cm": 31.0,
+    "status": "紅燈亮（<=50 cm）",
+    "rgb": {
+      "red": true,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858229,
+    "student_id": "D1546968",
+    "distance_cm": 23.2,
+    "status": "紅燈亮（<=50 cm）",
+    "rgb": {
+      "red": true,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858241,
+    "student_id": "D1546968",
+    "distance_cm": 68.5,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858253,
+    "student_id": "D1546968",
+    "distance_cm": 208.6,
+    "status": "超出範圍 -> 全滅",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": false
+    },
+    "mode": "SIM"
+  },
+  {
+    "timestamp": 1797858265,
+    "student_id": "D1546968",
+    "distance_cm": 93.7,
+    "status": "藍燈亮（50~100 cm）",
+    "rgb": {
+      "red": false,
+      "green": false,
+      "blue": true
+    },
+    "mode": "SIM"
+  }
+]

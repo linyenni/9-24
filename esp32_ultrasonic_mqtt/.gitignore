@@ -1,0 +1,7 @@
+wifi_config.py
+__pycache__/
+*.pyc
+*.csv
+*.json
+.venv/
+.uv/

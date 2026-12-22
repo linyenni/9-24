@@ -1,0 +1,9 @@
+[project]
+name = "esp32-ultrasonic-mqtt"
+version = "0.1.0"
+description = "ESP32 ultrasonic + RGB + MQTT telemetry with desktop simulation fallback"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+dev-dependencies = []
