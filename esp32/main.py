@@ -40,13 +40,13 @@ def set_rgb_by_distance(distance, rgb_pins):
     if distance is None:
         values = (0, 0, 0)
         status = "無效/逾時"
-    elif distance <= 50:
+    elif distance <= 100:
         values = (1, 0, 0)
         status = "紅燈"
-    elif distance <= 100:
+    elif distance <= 300:
         values = (0, 0, 1)
         status = "藍燈"
-    elif distance <= 200:
+    elif distance <= 500:
         values = (0, 1, 0)
         status = "綠燈"
     else:
